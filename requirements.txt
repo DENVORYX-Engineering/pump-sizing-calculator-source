@@ -1,0 +1,5 @@
+# NumPy is pinned below 2.4 for compatibility with older CPUs.
+numpy==2.3.5
+iapws>=1.5.4
+PySide6>=6.10
+pytest>=8.0
