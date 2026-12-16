@@ -1,5 +1,0 @@
-Version 0.3 packaging checks:
-- Python source files compiled with py_compile.
-- Calculation-engine tests are carried forward from v0.2.
-- GUI runtime must be smoke-tested on the target Windows computer after PySide6 installation.
-- No claim is made that the GUI calculation workflow is complete or engineering-validated.
